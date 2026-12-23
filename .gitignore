@@ -1,0 +1,20 @@
+# Local Node.js installation
+/node-v*-win-*/
+/node.zip
+
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+*.log
+
+# Local configuration, credentials and data
+.env
+.env.*
+!.env.example
+/staff-logins.txt
+.data/
+.local-backups/
+
+# Audit export
+/permission-audit/SST-permission-audit.zip

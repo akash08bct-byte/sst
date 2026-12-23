@@ -1,0 +1,252 @@
+{
+  "Admin": {
+    "nav": [
+      "home",
+      "finance",
+      "branches",
+      "roles",
+      "users",
+      "categories",
+      "farms",
+      "activities",
+      "visits",
+      "suppliers",
+      "items",
+      "orders",
+      "lots",
+      "requests",
+      "vehicles",
+      "drivers",
+      "trips",
+      "expenses",
+      "payments",
+      "mappings",
+      "exports",
+      "ledger",
+      "history",
+      "settings"
+    ],
+    "cards": [
+      "branches",
+      "roles",
+      "users",
+      "categories",
+      "farms",
+      "activities",
+      "visits",
+      "suppliers",
+      "items",
+      "orders",
+      "lots",
+      "requests",
+      "vehicles",
+      "drivers",
+      "trips",
+      "expenses",
+      "payments",
+      "mappings",
+      "exports",
+      "ledger",
+      "history",
+      "settings"
+    ]
+  },
+  "PRO": {
+    "nav": [
+      "home",
+      "finance",
+      "items",
+      "orders",
+      "lots",
+      "requests",
+      "vehicles",
+      "drivers",
+      "trips",
+      "expenses",
+      "payments",
+      "exports",
+      "ledger"
+    ],
+    "cards": [
+      "items",
+      "orders",
+      "lots",
+      "requests",
+      "vehicles",
+      "drivers",
+      "trips",
+      "expenses",
+      "payments",
+      "exports",
+      "ledger"
+    ]
+  },
+  "Regional": {
+    "nav": [
+      "home",
+      "branches"
+    ],
+    "cards": [
+      "branches"
+    ]
+  },
+  "DManager": {
+    "nav": [
+      "home",
+      "branches",
+      "users"
+    ],
+    "cards": [
+      "branches",
+      "users"
+    ]
+  },
+  "MManager": {
+    "nav": [
+      "home",
+      "branches",
+      "users"
+    ],
+    "cards": [
+      "branches",
+      "users"
+    ]
+  },
+  "D1": {
+    "nav": [
+      "home",
+      "categories",
+      "farms",
+      "activities",
+      "visits",
+      "items",
+      "requests"
+    ],
+    "cards": [
+      "categories",
+      "farms",
+      "activities",
+      "visits",
+      "items",
+      "requests"
+    ]
+  },
+  "D2": {
+    "nav": [
+      "home",
+      "categories",
+      "farms",
+      "activities",
+      "visits",
+      "items",
+      "requests"
+    ],
+    "cards": [
+      "categories",
+      "farms",
+      "activities",
+      "visits",
+      "items",
+      "requests"
+    ]
+  },
+  "M1": {
+    "nav": [
+      "home",
+      "categories",
+      "farms",
+      "activities",
+      "visits",
+      "items",
+      "requests"
+    ],
+    "cards": [
+      "categories",
+      "farms",
+      "activities",
+      "visits",
+      "items",
+      "requests"
+    ]
+  },
+  "M2": {
+    "nav": [
+      "home",
+      "categories",
+      "farms",
+      "activities",
+      "visits",
+      "items",
+      "requests"
+    ],
+    "cards": [
+      "categories",
+      "farms",
+      "activities",
+      "visits",
+      "items",
+      "requests"
+    ]
+  },
+  "Accounts": {
+    "nav": [
+      "home",
+      "finance",
+      "expenses",
+      "payments",
+      "exports"
+    ],
+    "cards": [
+      "expenses",
+      "payments",
+      "exports"
+    ]
+  },
+  "Transport": {
+    "nav": [
+      "home",
+      "vehicles",
+      "drivers",
+      "trips"
+    ],
+    "cards": [
+      "vehicles",
+      "drivers",
+      "trips"
+    ]
+  },
+  "Feed": {
+    "nav": [
+      "home",
+      "items",
+      "orders",
+      "lots",
+      "requests",
+      "ledger"
+    ],
+    "cards": [
+      "items",
+      "orders",
+      "lots",
+      "requests",
+      "ledger"
+    ]
+  },
+  "Medicine": {
+    "nav": [
+      "home",
+      "items",
+      "orders",
+      "lots",
+      "requests",
+      "ledger"
+    ],
+    "cards": [
+      "items",
+      "orders",
+      "lots",
+      "requests",
+      "ledger"
+    ]
+  }
+}

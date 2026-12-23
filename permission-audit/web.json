@@ -1,0 +1,578 @@
+[
+  [
+    "SST Admin",
+    "Overview",
+    "Dashboard data loading",
+    "No error",
+    "No error",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "SST Admin",
+    "Requests",
+    "approve buttons on eligible pending requests",
+    8,
+    "8",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "SST Admin",
+    "Requests",
+    "reject buttons on eligible pending requests",
+    8,
+    "8",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "SST Admin",
+    "Navigation",
+    "Sidebar vs configured views",
+    "home, finance, branches, roles, users, categories, farms, activities, visits, suppliers, items, orders, lots, requests, vehicles, drivers, trips, expenses, payments, mappings, exports, ledger, history, settings",
+    "home, finance, branches, roles, users, categories, farms, activities, visits, suppliers, items, orders, lots, requests, vehicles, drivers, trips, expenses, payments, mappings, exports, ledger, history, settings",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "SST Admin",
+    "Overview",
+    "Cards vs configured generic views",
+    "branches, roles, users, categories, farms, activities, visits, suppliers, items, orders, lots, requests, vehicles, drivers, trips, expenses, payments, mappings, exports, ledger, history, settings",
+    "branches, roles, users, categories, farms, activities, visits, suppliers, items, orders, lots, requests, vehicles, drivers, trips, expenses, payments, mappings, exports, ledger, history, settings",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "SST Admin",
+    "Branches",
+    "Add record",
+    "Visible",
+    "Visible",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "SST Admin",
+    "Branches",
+    "Management menu",
+    "edit,delete,archive",
+    "edit,delete,archive",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "PRO Manager",
+    "Overview",
+    "Dashboard data loading",
+    "No error",
+    "No error",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "PRO Manager",
+    "Requests",
+    "approve buttons on eligible pending requests",
+    8,
+    "8",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "PRO Manager",
+    "Requests",
+    "reject buttons on eligible pending requests",
+    8,
+    "8",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "PRO Manager",
+    "Navigation",
+    "Sidebar vs configured views",
+    "home, finance, items, orders, lots, requests, vehicles, drivers, trips, expenses, payments, exports, ledger",
+    "home, finance, items, orders, lots, requests, vehicles, drivers, trips, expenses, payments, exports, ledger",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "PRO Manager",
+    "Overview",
+    "Cards vs configured generic views",
+    "items, orders, lots, requests, vehicles, drivers, trips, expenses, payments, exports, ledger",
+    "items, orders, lots, requests, vehicles, drivers, trips, expenses, payments, exports, ledger",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "PRO Manager",
+    "Finance",
+    "Report buttons",
+    "Excel and PDF",
+    "Excel and PDF",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "PRO Manager",
+    "Finance",
+    "Export approved Day Book",
+    "XLSX download",
+    "Day Book.xlsx",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Regional Commercial Manager",
+    "Overview",
+    "Dashboard data loading",
+    "No error",
+    "No error",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Regional Commercial Manager",
+    "Navigation",
+    "Sidebar vs configured views",
+    "home, branches",
+    "home, branches",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Regional Commercial Manager",
+    "Overview",
+    "Cards vs configured generic views",
+    "branches",
+    "branches",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Regional Commercial Manager",
+    "Branches",
+    "Add record",
+    "Hidden",
+    "Hidden",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Regional Commercial Manager",
+    "Branches",
+    "Management menu",
+    "edit",
+    "edit",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Manager",
+    "Overview",
+    "Dashboard data loading",
+    "No error",
+    "Permission denied",
+    "FAIL",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Manager",
+    "Navigation",
+    "Sidebar vs configured views",
+    "home, branches, users",
+    "home, branches, users",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Manager",
+    "Overview",
+    "Cards vs configured generic views",
+    "branches, users",
+    "branches, users",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Manager",
+    "Supervisors",
+    "Open supervisor list",
+    "2 own supervisors",
+    "0 rows",
+    "FAIL",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Manager",
+    "Overview",
+    "Dashboard data loading",
+    "No error",
+    "Permission denied",
+    "FAIL",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Manager",
+    "Navigation",
+    "Sidebar vs configured views",
+    "home, branches, users",
+    "home, branches, users",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Manager",
+    "Overview",
+    "Cards vs configured generic views",
+    "branches, users",
+    "branches, users",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Manager",
+    "Supervisors",
+    "Open supervisor list",
+    "2 own supervisors",
+    "0 rows",
+    "FAIL",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Supervisor 1",
+    "Overview",
+    "Dashboard data loading",
+    "No error",
+    "No error",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Supervisor 1",
+    "Requests",
+    "approve buttons on eligible pending requests",
+    0,
+    "0",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Supervisor 1",
+    "Requests",
+    "reject buttons on eligible pending requests",
+    0,
+    "0",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Supervisor 1",
+    "Navigation",
+    "Sidebar vs configured views",
+    "home, categories, farms, activities, visits, items, requests",
+    "home, categories, farms, activities, visits, items, requests",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Supervisor 1",
+    "Overview",
+    "Cards vs configured generic views",
+    "categories, farms, activities, visits, items, requests",
+    "categories, farms, activities, visits, items, requests",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Supervisor 1",
+    "Requests",
+    "Farm choices",
+    "D1 Orchard",
+    "D1 Orchard",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Supervisor 1",
+    "Farms",
+    "Master controls",
+    "Hidden",
+    "0 visible",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Supervisor 2",
+    "Overview",
+    "Dashboard data loading",
+    "No error",
+    "No error",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Supervisor 2",
+    "Requests",
+    "approve buttons on eligible pending requests",
+    0,
+    "0",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Supervisor 2",
+    "Requests",
+    "reject buttons on eligible pending requests",
+    0,
+    "0",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Supervisor 2",
+    "Navigation",
+    "Sidebar vs configured views",
+    "home, categories, farms, activities, visits, items, requests",
+    "home, categories, farms, activities, visits, items, requests",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Supervisor 2",
+    "Overview",
+    "Cards vs configured generic views",
+    "categories, farms, activities, visits, items, requests",
+    "categories, farms, activities, visits, items, requests",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Supervisor 2",
+    "Requests",
+    "Farm choices",
+    "D2 Orchard",
+    "D2 Orchard",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Dharapuram Supervisor 2",
+    "Farms",
+    "Master controls",
+    "Hidden",
+    "0 visible",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Supervisor 1",
+    "Overview",
+    "Dashboard data loading",
+    "No error",
+    "No error",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Supervisor 1",
+    "Requests",
+    "approve buttons on eligible pending requests",
+    0,
+    "0",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Supervisor 1",
+    "Requests",
+    "reject buttons on eligible pending requests",
+    0,
+    "0",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Supervisor 1",
+    "Navigation",
+    "Sidebar vs configured views",
+    "home, categories, farms, activities, visits, items, requests",
+    "home, categories, farms, activities, visits, items, requests",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Supervisor 1",
+    "Overview",
+    "Cards vs configured generic views",
+    "categories, farms, activities, visits, items, requests",
+    "categories, farms, activities, visits, items, requests",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Supervisor 1",
+    "Requests",
+    "Farm choices",
+    "M1 Orchard",
+    "M1 Orchard",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Supervisor 1",
+    "Farms",
+    "Master controls",
+    "Hidden",
+    "0 visible",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Supervisor 2",
+    "Overview",
+    "Dashboard data loading",
+    "No error",
+    "No error",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Supervisor 2",
+    "Requests",
+    "approve buttons on eligible pending requests",
+    0,
+    "0",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Supervisor 2",
+    "Requests",
+    "reject buttons on eligible pending requests",
+    0,
+    "0",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Supervisor 2",
+    "Navigation",
+    "Sidebar vs configured views",
+    "home, categories, farms, activities, visits, items, requests",
+    "home, categories, farms, activities, visits, items, requests",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Supervisor 2",
+    "Overview",
+    "Cards vs configured generic views",
+    "categories, farms, activities, visits, items, requests",
+    "categories, farms, activities, visits, items, requests",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Supervisor 2",
+    "Requests",
+    "Farm choices",
+    "M2 Orchard",
+    "M2 Orchard",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Madathukulam Supervisor 2",
+    "Farms",
+    "Master controls",
+    "Hidden",
+    "0 visible",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Accounts User",
+    "Overview",
+    "Dashboard data loading",
+    "No error",
+    "No error",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Accounts User",
+    "Navigation",
+    "Sidebar vs configured views",
+    "home, finance, expenses, payments, exports",
+    "home, finance, expenses, payments, exports",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Accounts User",
+    "Overview",
+    "Cards vs configured generic views",
+    "expenses, payments, exports",
+    "expenses, payments, exports",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Accounts User",
+    "Finance",
+    "Report buttons",
+    "Excel and PDF",
+    "Excel and PDF",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Accounts User",
+    "Finance",
+    "Export approved Day Book",
+    "XLSX download",
+    "Day Book.xlsx",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Transport User",
+    "Overview",
+    "Dashboard data loading",
+    "No error",
+    "No error",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Transport User",
+    "Navigation",
+    "Sidebar vs configured views",
+    "home, vehicles, drivers, trips",
+    "home, vehicles, drivers, trips",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Transport User",
+    "Overview",
+    "Cards vs configured generic views",
+    "vehicles, drivers, trips",
+    "vehicles, drivers, trips",
+    "PASS",
+    "Chrome UI only"
+  ],
+  [
+    "Transport User",
+    "Vehicles",
+    "Create button",
+    "Visible",
+    "1 visible",
+    "PASS",
+    "Chrome UI only"
+  ]
+]

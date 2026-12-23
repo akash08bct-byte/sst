@@ -1,0 +1,62 @@
+{
+  "SST Admin": [
+    "all",
+    "*"
+  ],
+  "PRO Manager": [
+    "all",
+    "finance.view finance.create finance.export expenses.view payments.view exports.view finance.manage vehicles.view vehicles.create drivers.view trips.view trips.create trips.depart trips.confirm items.view lots.view orders.view requests.view ledger.view requests.approve requests.reject requests.prepare requests.dispatch lots.inward"
+  ],
+  "Regional Commercial Manager": [
+    "branch",
+    "branches.view branches.edit",
+    "D"
+  ],
+  "Dharapuram Manager": [
+    "branch",
+    "branches.view users.view users.edit",
+    "D"
+  ],
+  "Madathukulam Manager": [
+    "branch",
+    "branches.view users.view users.edit",
+    "M"
+  ],
+  "Dharapuram Supervisor 1": [
+    "assigned",
+    "farms.view categories.view items.view activities.view activities.create activities.submit visits.view visits.create requests.view requests.create requests.deliver requests.consume",
+    "D"
+  ],
+  "Dharapuram Supervisor 2": [
+    "assigned",
+    "farms.view categories.view items.view activities.view activities.create activities.submit visits.view visits.create requests.view requests.create requests.deliver requests.consume",
+    "D"
+  ],
+  "Madathukulam Supervisor 1": [
+    "assigned",
+    "farms.view categories.view items.view activities.view activities.create activities.submit visits.view visits.create requests.view requests.create requests.deliver requests.consume",
+    "M"
+  ],
+  "Madathukulam Supervisor 2": [
+    "assigned",
+    "farms.view categories.view items.view activities.view activities.create activities.submit visits.view visits.create requests.view requests.create requests.deliver requests.consume",
+    "M"
+  ],
+  "Accounts User": [
+    "branch",
+    "finance.view finance.create finance.export expenses.view payments.view exports.view",
+    "D"
+  ],
+  "Transport User": [
+    "all",
+    "vehicles.view vehicles.create drivers.view trips.view trips.create trips.depart trips.confirm"
+  ],
+  "Feed User": [
+    "all",
+    "items.view lots.view orders.view requests.view ledger.view requests.approve requests.reject requests.prepare requests.dispatch lots.inward"
+  ],
+  "Medicine User": [
+    "all",
+    "items.view lots.view orders.view requests.view ledger.view requests.approve requests.reject requests.prepare requests.dispatch lots.inward"
+  ]
+}
