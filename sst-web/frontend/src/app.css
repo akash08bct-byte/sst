@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.sticky-actions {
+  position: sticky;
+  right: 0;
+  z-index: 2;
+  background: #fff;
+  box-shadow: -5px 0 10px -6px #173b3255;
+  border-left: 1px solid #dbe6de;
+  text-align: center;
+  width: 1%;
+  padding: 8px 12px;
+}
+th.sticky-actions {
+  background: #fafbf9;
+}
+.sticky-actions > button {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  color: #37584f;
+  background: transparent;
+  cursor: pointer;
+}
+.sticky-actions > button:is(:hover, [aria-expanded="true"]) {
+  color: #12684d;
+  background: #e6f4ec;
+}
+.row-menu {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  width: 166px;
+  padding: 5px;
+  max-height: calc(100dvh - 16px);
+  overflow: auto;
+  border: 1px solid #dce7e0;
+  border-radius: 13px;
+  box-shadow:
+    0 8px 28px #0b342324,
+    0 2px 5px #0b34230a;
+  background: white;
+}
+.row-menu.user-workflow {
+  width: min(216px, calc(100vw - 16px));
+  text-align: left;
+}
+.user-workflow button[data-manage="disable"] {
+  color: #975414;
+}
+.user-workflow button[data-manage="delete"] {
+  border-top: 1px solid #e8ede9;
+  margin-top: 4px;
+}
+.row-menu button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 11px 13px;
+  border: 0;
+  background: white;
+  color: #234637;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+}
+.row-menu button:is(:hover, :focus-visible) {
+  background: #edf7f1;
+  color: #12684d;
+}
+.row-menu button[data-manage="delete"] {
+  color: #b52f3f;
+}
+.row-menu button[data-manage="delete"]:is(:hover, :focus-visible) {
+  background: #fff1f2;
+}
+.row-menu button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+body {
+  background: #f4f6f2;
+  color: #19382e;
+  font: 15px system-ui;
+}
+button,
+input,
+select {
+  padding: 10px 14px;
+  border-radius: 9px;
+  border: 1px solid #d9e1d9;
+  background: white;
+  max-width: 100%;
+}
+button:hover,
+button.active,
+button[type="submit"] {
+  background: #14694e;
+  color: white;
+}
+aside button {
+  display: block;
+  text-align: left;
+  width: 100%;
+  background: none;
+  border: none;
+}
+h1 {
+  font-size: 30px;
+  font-weight: 650;
+  letter-spacing: -1px;
+}
+th,
+td {
+  text-align: left;
+  padding: 14px;
+  border-bottom: 1px solid #eef1eb;
+  white-space: nowrap;
+  max-width: 330px;
+  overflow: auto;
+}
+th {
+  font-size: 13px;
+  color: #60796d;
+  background: #fafbf9;
+}
+label {
+  display: grid;
+  gap: 5px;
+  font-size: 14px;
+}
+dialog {
+  margin: auto;
+  padding: 26px;
+  border-radius: 20px;
+  width: 460px;
+  max-height: 90vh;
+}
+dialog::backdrop {
+  background: #102e2680;
+}
+section {
+  background: white;
+  border: 1px solid #dde6df;
+  border-radius: 16px;
+  overflow: auto;
+}

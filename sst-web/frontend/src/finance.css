@@ -1,0 +1,53 @@
+.books {
+  grid-template-columns: minmax(0, 1fr);
+}
+.books select {
+  background: white;
+  padding: 10px;
+  border: 1px solid #d9e1d9;
+  border-radius: 9px;
+  max-width: 100%;
+}
+.books dialog {
+  width: 540px;
+}
+.books td:last-child {
+  max-width: none;
+}
+.books td button {
+  padding: 6px 10px;
+}
+.books label {
+  font-size: 13px;
+}
+.books section:first-child small {
+  font-weight: 600;
+}
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .statement,
+  .statement * {
+    visibility: visible;
+  }
+  .statement {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+  .statement section {
+    overflow: visible;
+  }
+  .statement th,
+  .statement td {
+    font-size: 9pt;
+    padding: 3px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  @page {
+    size: landscape;
+  }
+}
